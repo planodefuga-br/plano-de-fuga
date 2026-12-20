@@ -1,22 +1,6 @@
 {
- "quando": "2026-12-19T15:55:54.062227+00:00",
+ "quando": "2026-12-20T16:11:38.934186+00:00",
  "token_presente": true,
- "conta": "planodefuga_br",
- "pagina": "Plano de Fuga",
- "ok_conta": true,
- "audio": {
-  "Happy Nation": [],
-  "Ace of Base": [],
-  "Happy Nation Ace of Base": [],
-  "(em alta, sem busca)": []
- },
- "limite_publicacao": [
-  {
-   "quota_usage": 0,
-   "config": {
-    "quota_total": 100,
-    "quota_duration": 86400
-   }
-  }
- ]
+ "ok_conta": false,
+ "erro": "GET me/accounts: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 19-Dec-26 13:47:21 PST. The current time is Sunday, 20-Dec-26 08:11:39 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"A_u0EmX9zbqAau5yHj-Navx\"}}"
 }
