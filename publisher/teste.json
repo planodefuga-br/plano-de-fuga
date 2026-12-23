@@ -1,6 +1,6 @@
 {
- "quando": "2026-12-22T17:59:26.791331+00:00",
+ "quando": "2026-12-23T17:55:20.353782+00:00",
  "token_presente": true,
  "ok_conta": false,
- "erro": "GET me/accounts: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 19-Dec-26 13:47:21 PST. The current time is Tuesday, 22-Dec-26 09:59:26 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"Ahol8lNiOUc_S3zivQ_O8js\"}}"
+ "erro": "GET me/accounts: 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 19-Dec-26 13:47:21 PST. The current time is Wednesday, 23-Dec-26 09:55:20 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"AhSgMjnQ_flq3mX7fU19c39\"}}"
 }
