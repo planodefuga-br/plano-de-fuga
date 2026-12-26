@@ -54,7 +54,12 @@ def conta_instagram():
 
 def buscar_audio(ig, busca):
     r = call("GET", "ig_audio", audio_type="music", user_id=ig, search_query=busca)
-    return r.get("data", [])
+    return faixas(r)
+
+
+def faixas(r):
+    """A Audio API devolve a lista em "audio" (não em "data")."""
+    return r.get("audio") or r.get("data") or []
 
 
 def wait_ready(cid, video=False):
@@ -126,40 +131,6 @@ def publish(ig, post):
     return call("POST", f"{ig}/media_publish", creation_id=c)["id"]
 
 
-def variantes_audio(ig):
-    """Diagnóstico: a busca de música volta vazia. Tenta outras versões da API e o token da página. Não guarda token."""
-    res = {}
-    tokens = {"usuario": TOKEN}
-    try:
-        for p in call("GET", "me/accounts", fields="access_token,instagram_business_account").get("data", []):
-            if (p.get("instagram_business_account") or {}).get("id") == ig:
-                tokens["pagina"] = p.get("access_token")
-        res["permissoes"] = [x["permission"] for x in call("GET", "me/permissions").get("data", []) if x.get("status") == "granted"]
-    except Exception as e:
-        res["erro_preparo"] = str(e)[:200]
-    for v in ("v22.0", "v24.0", "v25.0", "v26.0"):
-        for nome, tk in tokens.items():
-            for q in ("love", None):
-                par = {"audio_type": "music", "user_id": ig, "access_token": tk}
-                if q:
-                    par["search_query"] = q
-                url = f"https://graph.facebook.com/{v}/ig_audio?" + urllib.parse.urlencode(par)
-                try:
-                    with urllib.request.urlopen(url, timeout=40) as r:
-                        d = json.loads(r.read())
-                    itens = d.get("data", [])
-                    res[f"{v} {nome} {q}"] = [f"{x.get('title')} - {x.get('display_artist')}" for x in itens[:5]] or ("vazio; chaves: " + ",".join(d.keys()))
-                except urllib.error.HTTPError as e:
-                    try:
-                        m = json.loads(e.read()).get("error", {})
-                        res[f"{v} {nome} {q}"] = f"ERRO {e.code}/{m.get('code')}/{m.get('error_subcode')}: {str(m.get('message'))[:160]}"
-                    except Exception:
-                        res[f"{v} {nome} {q}"] = f"ERRO {e.code}"
-                except Exception as e:
-                    res[f"{v} {nome} {q}"] = "ERRO " + type(e).__name__
-    return res
-
-
 def teste():
     """Modo só testar: não publica nada, grava o diagnóstico em publisher/teste.json."""
     out = {"quando": dt.datetime.now(dt.timezone.utc).isoformat(), "token_presente": bool(TOKEN)}
@@ -171,21 +142,22 @@ def teste():
         except Exception as e:
             out["perfil"] = "ERRO: " + str(e)[:300]
         try:
-            r = call("GET", "ig_audio", audio_type="original_sound", user_id=ig).get("data", [])
-            out["audio_original"] = len(r)
+            r = faixas(call("GET", "ig_audio", audio_type="original_sound", user_id=ig))
+            out["audio_original"] = [{k: x.get(k) for k in ("audio_id", "title", "display_artist", "username", "duration_in_ms")} for x in r[:15]]
         except Exception as e:
             out["audio_original"] = "ERRO: " + str(e)[:300]
-        out["variantes"] = variantes_audio(ig)
         out["audio"] = {}
-        for busca in [AUDIO_TESTE, "Ace of Base", "Happy Nation Ace of Base", None]:
+        lista = ROOT / "publisher" / "buscas.txt"
+        buscas = [l.strip() for l in lista.read_text().splitlines() if l.strip()] if lista.exists() else [AUDIO_TESTE]
+        for busca in buscas + [None]:
             chave = busca or "(em alta, sem busca)"
             try:
                 if busca:
                     achados = buscar_audio(ig, busca)
                 else:
-                    achados = call("GET", "ig_audio", audio_type="music", user_id=ig).get("data", [])
+                    achados = faixas(call("GET", "ig_audio", audio_type="music", user_id=ig))
                 out["audio"][chave] = [
-                    {k: x.get(k) for k in ("audio_id", "title", "display_artist", "duration_in_ms")} for x in achados[:6]
+                    {k: x.get(k) for k in ("audio_id", "title", "display_artist", "duration_in_ms")} for x in achados[:(5 if busca else 60)]
                 ]
             except Exception as e:
                 out["audio"][chave] = "ERRO: " + str(e)[:300]
