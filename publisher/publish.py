@@ -111,7 +111,8 @@ def publish(ig, post):
         a = post.get("audio")
         if a:
             try:
-                achados = buscar_audio(ig, a["busca"])
+                # audio_id fixo (escolhido antes): se falhar, o post dá erro em vez de sair mudo
+                achados = [a] if a.get("audio_id") else buscar_audio(ig, a["busca"])
             except Exception as e:
                 print("Audio API falhou, segue com a faixa do vídeo:", e)
                 achados = []
@@ -119,7 +120,7 @@ def publish(ig, post):
                 params["audio_configuration"] = json.dumps({
                     "audio_id": achados[0]["audio_id"],
                     "audio_volume": a.get("volume_audio", 100),
-                    "video_volume": a.get("volume_video", 0),
+                    "video_volume": max(1, a.get("volume_video", 1)),
                 })
                 print("áudio da API:", achados[0].get("title"), "-", achados[0].get("display_artist"))
             else:
