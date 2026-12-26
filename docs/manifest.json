@@ -353,9 +353,9 @@
   "type": "reel",
   "auto": true,
   "publish_at": "2026-12-26T18:00:00Z",
-  "caption": "Os dois são brutos e pagos 14 vezes por ano\n\nDividindo por 12 meses, dá uns 1.132 euros em Portugal e 1.425 na Espanha\n\nAntes de escolher o país, compara com o aluguel da cidade\n\nFontes: Postal (16/12/2026) e e-konomista (18/02/2026)\n\n#portugal #espanha #sairdobrasil #planodefuga",
+  "caption": "Os dois valem a partir de janeiro, são brutos e pagos 14 vezes por ano\n\nDividindo por 12 meses, dá uns 1.132 euros em Portugal e 1.500 na Espanha\n\nAntes de escolher o país, compara com o aluguel da cidade\n\nFontes: La Moncloa e Postal (16/12/2026)\n\n#portugal #espanha #sairdobrasil #planodefuga",
   "media": [
-   "reels/r-7-salario-minimo.mp4"
+   "reels/r-7-salario-minimo-2027.mp4"
   ],
   "audio": {
    "audio_id": "419419575498186",
@@ -545,5 +545,349 @@
    "volume_video": 1
   },
   "note": "Aprovado pelo dono em 25/12/2026."
+ },
+ {
+  "id": "r-24-tia-euro",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-28T12:00:00Z",
+  "caption": "Quem é essa tia na tua família?\n\n#sairdobrasil #morarfora #planodefuga",
+  "media": [
+   "reels/r-24-tia-euro.mp4"
+  ],
+  "audio": {
+   "audio_id": "1402414611942108",
+   "title": "The Good, the Bad and the Ugly",
+   "display_artist": "Luca Artioli",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "k7-frases",
+  "type": "carousel",
+  "auto": true,
+  "publish_at": "2026-12-28T15:00:00Z",
+  "caption": "Qual dessas você mais ouviu?\n\n#sairdobrasil #morarfora #planodefuga",
+  "media": [
+   "k7-frases/01.jpg",
+   "k7-frases/02.jpg",
+   "k7-frases/03.jpg",
+   "k7-frases/04.jpg",
+   "k7-frases/05.jpg",
+   "k7-frases/06.jpg"
+  ],
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "r-26-fala-bora",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-28T18:00:00Z",
+  "caption": "Marca ele aqui\n\n#viajarsozinho #viagem #planodefuga",
+  "media": [
+   "reels/r-26-fala-bora.mp4"
+  ],
+  "audio": {
+   "audio_id": "419419575498186",
+   "title": "Clint Eastwood",
+   "display_artist": "Gorillaz",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "k3-cidadania-espanha",
+  "type": "carousel",
+  "auto": true,
+  "publish_at": "2026-12-28T21:00:00Z",
+  "caption": "Brasileiro de nascimento pode pedir a nacionalidade espanhola depois de 2 anos seguidos com residência legal, contados logo antes do pedido. Tempo irregular não conta\n\nQuem fala português também precisa do DELE A2, porque a dispensa é pra país de língua espanhola\n\nA taxa é 104,05 euros, fora as provas, as traduções e a apostila. O pedido é pela internet, no Ministério da Justiça, e a resposta pode passar de um ano\n\nSe o teu visto é de estudante, confirma antes com um advogado se esse tempo conta\n\nFontes: Código Civil espanhol (artigo 22) e os guias de 2026 dos escritórios Olga Caballero, Valerma e JRM\n\n#espanha #cidadaniaespanhola #sairdobrasil #planodefuga",
+  "media": [
+   "k3-cidadania-espanha/01.jpg",
+   "k3-cidadania-espanha/02.jpg",
+   "k3-cidadania-espanha/03.jpg",
+   "k3-cidadania-espanha/04.jpg",
+   "k3-cidadania-espanha/05.jpg"
+  ],
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "r-33-despedida",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-29T00:00:00Z",
+  "caption": "Do que você ia sentir falta?\n\n#brasilia #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-33-despedida.mp4"
+  ],
+  "audio": {
+   "audio_id": "380082935887878",
+   "title": "Doe Eyes",
+   "display_artist": "Lennie Niehaus, Clint Eastwood",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "r-30-cachorro-onibus",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-29T12:00:00Z",
+  "caption": "Ônibus pro Gerês, norte de Portugal\n\n#geres #portugal #planodefuga",
+  "media": [
+   "reels/r-30-cachorro-onibus.mp4"
+  ],
+  "audio": {
+   "audio_id": "218186538911105",
+   "title": "The Ecstasy of Gold",
+   "display_artist": "Ennio Morricone",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "k5-salario-europa",
+  "type": "carousel",
+  "auto": true,
+  "publish_at": "2026-12-29T15:00:00Z",
+  "caption": "Valores brutos de 2026, com o ano dividido por 12, pra dar pra comparar um país com o outro\n\nEm janeiro sobe em quase todos. Na Espanha vai pra 1.286 euros em 14 pagamentos, e em Portugal pra 970, também em 14\n\nAs fotos são de Portugal, Espanha e Itália\n\nFontes: Eurostat (julho de 2026), via TalentUp, e La Moncloa\n\n#salariominimo #europa #sairdobrasil #planodefuga",
+  "media": [
+   "k5-salario-europa/01.jpg",
+   "k5-salario-europa/02.jpg",
+   "k5-salario-europa/03.jpg",
+   "k5-salario-europa/04.jpg",
+   "k5-salario-europa/05.jpg",
+   "k5-salario-europa/06.jpg",
+   "k5-salario-europa/07.jpg"
+  ],
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "r-25-chefe-trilha",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-29T18:00:00Z",
+  "caption": "Manda pro colega de trabalho\n\n#geres #portugal #planodefuga",
+  "media": [
+   "reels/r-25-chefe-trilha.mp4"
+  ],
+  "audio": {
+   "audio_id": "333300583978221",
+   "title": "Interior Student Cafe",
+   "display_artist": "Maurice Jarre",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "k1-amigos-sozinho",
+  "type": "carousel",
+  "auto": true,
+  "publish_at": "2026-12-29T21:00:00Z",
+  "caption": "Com amigos ou sozinho?\n\n#viajarsozinho #viagem #planodefuga",
+  "media": [
+   "k1-amigos-sozinho/01.jpg",
+   "k1-amigos-sozinho/02.jpg",
+   "k1-amigos-sozinho/03.jpg",
+   "k1-amigos-sozinho/04.jpg",
+   "k1-amigos-sozinho/05.jpg",
+   "k1-amigos-sozinho/06.jpg"
+  ],
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "r-31-aniversario",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-30T00:00:00Z",
+  "caption": "Manda pra quem tá longe\n\n#sairdobrasil #morarfora #planodefuga",
+  "media": [
+   "reels/r-31-aniversario.mp4"
+  ],
+  "audio": {
+   "audio_id": "1425589546287095",
+   "title": "Futile Devices (Slowed Instrumental)",
+   "display_artist": "Valenca, Tonyrz",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "r-27-detran",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-30T12:00:00Z",
+  "caption": "Gerês, norte de Portugal\n\n#geres #portugal #planodefuga",
+  "media": [
+   "reels/r-27-detran.mp4"
+  ],
+  "audio": {
+   "audio_id": "2073839156128914",
+   "title": "Atlantis (Sped Up)",
+   "display_artist": "Seafret",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "k4-nomade-renda",
+  "type": "carousel",
+  "auto": true,
+  "publish_at": "2026-12-30T15:00:00Z",
+  "caption": "É a renda mínima que cada país pediu em 2026 no visto de nômade digital, só pra uma pessoa. Levando família, sobe\n\nPortugal e Espanha usam o salário mínimo na conta, então em janeiro devem ir pra uns 3.880 e 3.000 euros\n\nA Itália também pede diploma ou experiência na área. Confere no consulado antes, porque cada um pede documento diferente\n\nAs fotos são de Portugal, Espanha e Itália\n\nFontes: Italianismo (fevereiro de 2026) e Remessa Online (outubro de 2026)\n\n#nomadedigital #trabalhoremoto #sairdobrasil #planodefuga",
+  "media": [
+   "k4-nomade-renda/01.jpg",
+   "k4-nomade-renda/02.jpg",
+   "k4-nomade-renda/03.jpg",
+   "k4-nomade-renda/04.jpg",
+   "k4-nomade-renda/05.jpg",
+   "k4-nomade-renda/06.jpg"
+  ],
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "r-29-aldeia",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-30T18:00:00Z",
+  "caption": "Quantas pessoas tem no teu?\n\n#geres #portugal #planodefuga",
+  "media": [
+   "reels/r-29-aldeia.mp4"
+  ],
+  "audio": {
+   "audio_id": "3886749604877519",
+   "title": "saber de ti",
+   "display_artist": "Hey Kid",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "k2-terca-feira",
+  "type": "carousel",
+  "auto": true,
+  "publish_at": "2026-12-30T21:00:00Z",
+  "caption": "Faltou qual?\n\n#sairdobrasil #morarfora #planodefuga",
+  "media": [
+   "k2-terca-feira/01.jpg",
+   "k2-terca-feira/02.jpg",
+   "k2-terca-feira/03.jpg",
+   "k2-terca-feira/04.jpg",
+   "k2-terca-feira/05.jpg",
+   "k2-terca-feira/06.jpg"
+  ],
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "r-34-boleto",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-31T00:00:00Z",
+  "caption": "Mora fora? Conta aqui o que ninguém te avisou\n\n#sairdobrasil #morarfora #planodefuga",
+  "media": [
+   "reels/r-34-boleto.mp4"
+  ],
+  "audio": {
+   "audio_id": "419419575498186",
+   "title": "Clint Eastwood",
+   "display_artist": "Gorillaz",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "k6-geres-sem-carro",
+  "type": "carousel",
+  "auto": true,
+  "publish_at": "2026-12-31T12:00:00Z",
+  "caption": "O ônibus sai da Central de Camionagem de Braga, pela Mobilidade Cávado. No inverno e no fim de semana tem menos horário, então confere no dia\n\nNo total dá umas 3 horas desde o Porto\n\nFonte: Grupo Dicas\n\n#geres #portugal #planodefuga",
+  "media": [
+   "k6-geres-sem-carro/01.jpg",
+   "k6-geres-sem-carro/02.jpg",
+   "k6-geres-sem-carro/03.jpg",
+   "k6-geres-sem-carro/04.jpg",
+   "k6-geres-sem-carro/05.jpg",
+   "k6-geres-sem-carro/06.jpg"
+  ],
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "r-35-nomade",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-31T15:00:00Z",
+  "caption": "É o visto de nômade digital de Portugal, o D8. O básico:\n\nTrabalhar pra empresa ou cliente de fora de Portugal\nProvar uma média de 4 salários mínimos portugueses nos últimos 3 meses. Em 2026 eram 3.680 euros, e com o mínimo de 970 em janeiro dá 3.880\n\nConfere a lista de documentos em vistos.mne.gov.pt\n\nFontes: DN Brasil (14/10/2026) e Cidadania e Visto (dezembro de 2026)\n\n#nomadedigital #portugal #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-35-nomade.mp4"
+  ],
+  "audio": {
+   "audio_id": "2073839156128914",
+   "title": "Atlantis (Sped Up)",
+   "display_artist": "Seafret",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "k8-primeira-viagem",
+  "type": "carousel",
+  "auto": true,
+  "publish_at": "2026-12-31T18:00:00Z",
+  "caption": "Pra onde vai ser a tua?\n\n#viajarsozinho #viagem #planodefuga",
+  "media": [
+   "k8-primeira-viagem/01.jpg",
+   "k8-primeira-viagem/02.jpg",
+   "k8-primeira-viagem/03.jpg",
+   "k8-primeira-viagem/04.jpg",
+   "k8-primeira-viagem/05.jpg",
+   "k8-primeira-viagem/06.jpg"
+  ],
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "r-28-sete-ondas",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-31T21:00:00Z",
+  "caption": "Qual é o teu pedido?\n\n#sairdobrasil #morarfora #planodefuga",
+  "media": [
+   "reels/r-28-sete-ondas.mp4"
+  ],
+  "audio": {
+   "audio_id": "1504185981592554",
+   "title": "The End Of The World",
+   "display_artist": "SIENNA SPIRO",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
+ },
+ {
+  "id": "r-32-ano-novo",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-01T00:00:00Z",
+  "caption": "Feliz 2027\n\n#brasilia #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-32-ano-novo.mp4"
+  ],
+  "audio": {
+   "audio_id": "408954803191644",
+   "title": "Forever Young",
+   "display_artist": "Alphaville",
+   "volume_audio": 100,
+   "volume_video": 1
+  },
+  "note": "Dono pediu 20 prontos e agendados em 26/12/2026."
  }
 ]
