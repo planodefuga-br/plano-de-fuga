@@ -1,9 +1,15 @@
 {
- "quando": "2026-12-25T23:04:46.570870+00:00",
+ "quando": "2026-12-26T00:39:09.701689+00:00",
  "token_presente": true,
  "conta": "planodefuga_br",
  "pagina": "Plano de Fuga",
  "ok_conta": true,
+ "perfil": {
+  "id": "17841463400721026",
+  "followers_count": 6,
+  "media_count": 5
+ },
+ "audio_original": 0,
  "audio": {
   "Happy Nation": [],
   "Ace of Base": [],
