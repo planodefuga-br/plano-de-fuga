@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-26T00:39:09.701689+00:00",
+ "quando": "2026-12-26T00:47:12.987432+00:00",
  "token_presente": true,
  "conta": "planodefuga_br",
  "pagina": "Plano de Fuga",
@@ -10,6 +10,32 @@
   "media_count": 5
  },
  "audio_original": 0,
+ "variantes": {
+  "permissoes": [
+   "pages_show_list",
+   "business_management",
+   "instagram_basic",
+   "instagram_content_publish",
+   "pages_read_engagement",
+   "public_profile"
+  ],
+  "v22.0 usuario love": "vazio; chaves: audio,paging",
+  "v22.0 usuario None": "vazio; chaves: audio,paging",
+  "v22.0 pagina love": "vazio; chaves: audio,paging",
+  "v22.0 pagina None": "vazio; chaves: audio,paging",
+  "v24.0 usuario love": "vazio; chaves: audio,paging",
+  "v24.0 usuario None": "vazio; chaves: audio,paging",
+  "v24.0 pagina love": "vazio; chaves: audio,paging",
+  "v24.0 pagina None": "vazio; chaves: audio,paging",
+  "v25.0 usuario love": "vazio; chaves: audio,paging",
+  "v25.0 usuario None": "vazio; chaves: audio,paging",
+  "v25.0 pagina love": "vazio; chaves: audio,paging",
+  "v25.0 pagina None": "vazio; chaves: audio,paging",
+  "v26.0 usuario love": "vazio; chaves: audio,paging",
+  "v26.0 usuario None": "vazio; chaves: audio,paging",
+  "v26.0 pagina love": "vazio; chaves: audio,paging",
+  "v26.0 pagina None": "vazio; chaves: audio,paging"
+ },
  "audio": {
   "Happy Nation": [],
   "Ace of Base": [],
