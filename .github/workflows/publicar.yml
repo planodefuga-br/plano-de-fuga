@@ -35,4 +35,4 @@ jobs:
           git config user.name "plano-de-fuga-bot"
           git config user.email "bot@users.noreply.github.com"
           for f in publisher/state.json publisher/teste.json; do [ -f "$f" ] && git add "$f"; done; true
-          git diff --cached --quiet || (git commit -m "estado de publicação" && git push)
+          git diff --cached --quiet || (git commit -m "estado de publicação" && for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done)

@@ -30,4 +30,4 @@ jobs:
           git config user.name "plano-de-fuga-bot"
           git config user.email "bot@users.noreply.github.com"
           [ -f publisher/teste.json ] && git add publisher/teste.json; true
-          git diff --cached --quiet || (git commit -m "teste da Audio API" && git push)
+          git diff --cached --quiet || (git commit -m "teste da Audio API" && for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done)
