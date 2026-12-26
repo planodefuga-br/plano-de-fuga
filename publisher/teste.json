@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-26T00:47:12.987432+00:00",
+ "quando": "2026-12-26T00:48:31.923940+00:00",
  "token_presente": true,
  "conta": "planodefuga_br",
  "pagina": "Plano de Fuga",
@@ -9,38 +9,880 @@
   "followers_count": 6,
   "media_count": 5
  },
- "audio_original": 0,
- "variantes": {
-  "permissoes": [
-   "pages_show_list",
-   "business_management",
-   "instagram_basic",
-   "instagram_content_publish",
-   "pages_read_engagement",
-   "public_profile"
-  ],
-  "v22.0 usuario love": "vazio; chaves: audio,paging",
-  "v22.0 usuario None": "vazio; chaves: audio,paging",
-  "v22.0 pagina love": "vazio; chaves: audio,paging",
-  "v22.0 pagina None": "vazio; chaves: audio,paging",
-  "v24.0 usuario love": "vazio; chaves: audio,paging",
-  "v24.0 usuario None": "vazio; chaves: audio,paging",
-  "v24.0 pagina love": "vazio; chaves: audio,paging",
-  "v24.0 pagina None": "vazio; chaves: audio,paging",
-  "v25.0 usuario love": "vazio; chaves: audio,paging",
-  "v25.0 usuario None": "vazio; chaves: audio,paging",
-  "v25.0 pagina love": "vazio; chaves: audio,paging",
-  "v25.0 pagina None": "vazio; chaves: audio,paging",
-  "v26.0 usuario love": "vazio; chaves: audio,paging",
-  "v26.0 usuario None": "vazio; chaves: audio,paging",
-  "v26.0 pagina love": "vazio; chaves: audio,paging",
-  "v26.0 pagina None": "vazio; chaves: audio,paging"
- },
+ "audio_original": [
+  {
+   "audio_id": "29537828712523599",
+   "title": "Original audio",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 18400
+  },
+  {
+   "audio_id": "25961952173493627",
+   "title": "Original audio",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 28758
+  },
+  {
+   "audio_id": "29658326387108631",
+   "title": "Original audio",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 45000
+  },
+  {
+   "audio_id": "28719685994338419",
+   "title": "Original audio",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 20566
+  },
+  {
+   "audio_id": "26004961962439119",
+   "title": "Original audio",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 13266
+  },
+  {
+   "audio_id": "3132622323696161",
+   "title": "I Know What You Want x Madison Calley",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 57885
+  },
+  {
+   "audio_id": "1048526387234935",
+   "title": "Original audio",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 36074
+  },
+  {
+   "audio_id": "1498061781014596",
+   "title": "Indila - Love Story",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 22197
+  },
+  {
+   "audio_id": "3629624960687524",
+   "title": "Soulmate x Amélie x Interstellar x Passacaglia",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 58699
+  },
+  {
+   "audio_id": "647067486860363",
+   "title": "Clocks - Coldplay",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 14929
+  },
+  {
+   "audio_id": "285192784590236",
+   "title": "Gifts to your future self",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 39101
+  },
+  {
+   "audio_id": "1557001441730708",
+   "title": "M83 Outro",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 24217
+  },
+  {
+   "audio_id": "1107660630498769",
+   "title": "Original audio",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 29465
+  },
+  {
+   "audio_id": "693239499323519",
+   "title": "Bruninho’s Theme Song",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 58746
+  },
+  {
+   "audio_id": "1695904877896386",
+   "title": "MEET ME HALFWAY X I FOLLOW RIVERS (ALTÉGO MIX)",
+   "display_artist": null,
+   "username": null,
+   "duration_in_ms": 40239
+  }
+ ],
  "audio": {
-  "Happy Nation": [],
-  "Ace of Base": [],
-  "Happy Nation Ace of Base": [],
-  "(em alta, sem busca)": []
+  "Happy Nation Ace of Base": [
+   {
+    "audio_id": "592285976921117",
+    "title": "Donde Tu Like It (Instrumental)",
+    "display_artist": "Company Money",
+    "duration_in_ms": 168050
+   },
+   {
+    "audio_id": "1108775366586941",
+    "title": "Time Millionaires (feat. Dani Coxe)",
+    "display_artist": "Agent 23",
+    "duration_in_ms": 226371
+   }
+  ],
+  "Nothing's Gonna Hurt You Baby Cigarettes After Sex": [],
+  "Apocalypse Cigarettes After Sex": [
+   {
+    "audio_id": "904492421906622",
+    "title": "Sorcerer's Apprentice (Reels Sound - Listicle)",
+    "display_artist": "Mike Block",
+    "duration_in_ms": 30145
+   },
+   {
+    "audio_id": "790540610751673",
+    "title": "Summertime",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 74380
+   },
+   {
+    "audio_id": "2522464188181028",
+    "title": "After Hours",
+    "display_artist": "Fellow Travelers",
+    "duration_in_ms": 62880
+   },
+   {
+    "audio_id": "996445452694312",
+    "title": "Misplaced My Anxiety",
+    "display_artist": "Todd Clouser",
+    "duration_in_ms": 199646
+   },
+   {
+    "audio_id": "353569902368455",
+    "title": "Rose",
+    "display_artist": "KNOTTS",
+    "duration_in_ms": 198190
+   }
+  ],
+  "Sudno Molchat Doma": [],
+  "Sweater Weather The Neighbourhood": [
+   {
+    "audio_id": "1364616540355148",
+    "title": "The One I Miss",
+    "display_artist": "Phillipe Bianco",
+    "duration_in_ms": 235140
+   },
+   {
+    "audio_id": "319305310559429",
+    "title": "Shafay Dagh (Healing The Wound)",
+    "display_artist": "Shamali Afghan",
+    "duration_in_ms": 177717
+   },
+   {
+    "audio_id": "9129948813734307",
+    "title": "Don't Wanna Be In Love",
+    "display_artist": "GEEZ",
+    "duration_in_ms": 197968
+   },
+   {
+    "audio_id": "3353686638118022",
+    "title": "Sweater Weather Song (Reels Sound - Before & After)",
+    "display_artist": "Nati Boulier",
+    "duration_in_ms": 27050
+   },
+   {
+    "audio_id": "307637636827839",
+    "title": "Listen Close",
+    "display_artist": "Alex G",
+    "duration_in_ms": 141257
+   }
+  ],
+  "Do I Wanna Know Arctic Monkeys": [
+   {
+    "audio_id": "3371848272995284",
+    "title": "Hid In The Hills",
+    "display_artist": "Company Money",
+    "duration_in_ms": 60829
+   }
+  ],
+  "Somewhere Only We Know Keane": [
+   {
+    "audio_id": "1057289010221431",
+    "title": "Beneath A Thousand Suns",
+    "display_artist": "Magnetic Sirens",
+    "duration_in_ms": 62125
+   }
+  ],
+  "Ordinary Alex Warren": [
+   {
+    "audio_id": "919012530717627",
+    "title": "You're Good, You're Beautiful (Instrumental)",
+    "display_artist": "Bryan Todd",
+    "duration_in_ms": 200274
+   },
+   {
+    "audio_id": "3307598756128651",
+    "title": "Get The (Bleep) Out The Way 30s (Instrumental)",
+    "display_artist": "Kolektivo",
+    "duration_in_ms": 30000
+   }
+  ],
+  "Aruna Diplo": [],
+  "Pink Floyd Time": [
+   {
+    "audio_id": "976299230340697",
+    "title": "Someday (Instrumental)",
+    "display_artist": "Cy Curnin",
+    "duration_in_ms": 219000
+   },
+   {
+    "audio_id": "268554776068126",
+    "title": "Magic (Instrumental)",
+    "display_artist": "Alex G",
+    "duration_in_ms": 233589
+   },
+   {
+    "audio_id": "2913736298667265",
+    "title": "Kickstand",
+    "display_artist": "Lance Taber",
+    "duration_in_ms": 220831
+   },
+   {
+    "audio_id": "523270413537344",
+    "title": "Rock Out",
+    "display_artist": "Ecklectic Music",
+    "duration_in_ms": 176720
+   },
+   {
+    "audio_id": "937800496012793",
+    "title": "Breathe",
+    "display_artist": "Jordan Olmos",
+    "duration_in_ms": 70053
+   }
+  ],
+  "Mockingbird Eminem": [
+   {
+    "audio_id": "1649979542404348",
+    "title": "Get It",
+    "display_artist": "Mike Floss",
+    "duration_in_ms": 136790
+   },
+   {
+    "audio_id": "1097330362238396",
+    "title": "Life's What You Make It",
+    "display_artist": "Julia Gartha",
+    "duration_in_ms": 152195
+   }
+  ],
+  "Aquarela do Brasil": [
+   {
+    "audio_id": "1345161966427060",
+    "title": "Procuro Por Você (Instrumental)",
+    "display_artist": "Adriana Mezzadri",
+    "duration_in_ms": 229218
+   },
+   {
+    "audio_id": "2437207973173500",
+    "title": "Tico-Tico (feat. Trio Brasileiro)",
+    "display_artist": "Jayme Stone",
+    "duration_in_ms": 165316
+   },
+   {
+    "audio_id": "1459532200821071",
+    "title": "Sonho Brasileiro (feat. Ramon Stagnaro)",
+    "display_artist": "Kolektivo",
+    "duration_in_ms": 143125
+   },
+   {
+    "audio_id": "636226650214410",
+    "title": "Super Bloom",
+    "display_artist": "Nick Gallant",
+    "duration_in_ms": 139290
+   },
+   {
+    "audio_id": "501213770687016",
+    "title": "Kids",
+    "display_artist": "Black Box",
+    "duration_in_ms": 181723
+   }
+  ],
+  "Vou Festejar Beth Carvalho": [],
+  "Tô Voltando Simone": [
+   {
+    "audio_id": "4650417888346814",
+    "title": "Blue Danube",
+    "display_artist": "Mike Block",
+    "duration_in_ms": 213088
+   }
+  ],
+  "Adeus América": [],
+  "Leaving on a Jet Plane": [
+   {
+    "audio_id": "1233989833925101",
+    "title": "Fly High",
+    "display_artist": "MoZaic",
+    "duration_in_ms": 192140
+   }
+  ],
+  "Hit the Road Jack Ray Charles": [],
+  "Another Love Tom Odell": [
+   {
+    "audio_id": "1754413439232431",
+    "title": "Black Eyes",
+    "display_artist": "cloud cover",
+    "duration_in_ms": 59350
+   },
+   {
+    "audio_id": "714893993467531",
+    "title": "Magic",
+    "display_artist": "Tony Dark Eyes",
+    "duration_in_ms": 131630
+   },
+   {
+    "audio_id": "3389157828007715",
+    "title": "Like A River",
+    "display_artist": "Ethnu, SIRMA",
+    "duration_in_ms": 156485
+   },
+   {
+    "audio_id": "1232349527592945",
+    "title": "Lonely",
+    "display_artist": "Xerogi",
+    "duration_in_ms": 164003
+   }
+  ],
+  "Space Song Beach House": [
+   {
+    "audio_id": "1306349083252374",
+    "title": "Lost In The City",
+    "display_artist": "Golden Braid Productions",
+    "duration_in_ms": 205261
+   },
+   {
+    "audio_id": "806487351156254",
+    "title": "Forever",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 127284
+   },
+   {
+    "audio_id": "904492421906622",
+    "title": "Sorcerer's Apprentice (Reels Sound - Listicle)",
+    "display_artist": "Mike Block",
+    "duration_in_ms": 30145
+   },
+   {
+    "audio_id": "1059594296452819",
+    "title": "Deepest Blue",
+    "display_artist": "Company Money",
+    "duration_in_ms": 69190
+   },
+   {
+    "audio_id": "433993269084047",
+    "title": "Here With Me",
+    "display_artist": "Indian Run",
+    "duration_in_ms": 218830
+   }
+  ],
+  "Resonance Home": [
+   {
+    "audio_id": "1360674591646520",
+    "title": "A Bailar (Instrumental)",
+    "display_artist": "Company Money",
+    "duration_in_ms": 148800
+   },
+   {
+    "audio_id": "1559613760772734",
+    "title": "Paint The Sky",
+    "display_artist": "Mark Gold",
+    "duration_in_ms": 225941
+   },
+   {
+    "audio_id": "1817790419384049",
+    "title": "The Quiet Confident",
+    "display_artist": "Magnetic Sirens",
+    "duration_in_ms": 64160
+   }
+  ],
+  "Runaway Kanye West": [
+   {
+    "audio_id": "1229400425375983",
+    "title": "Kitchen Perc (Reels Sound - Listicle)",
+    "display_artist": "POTG",
+    "duration_in_ms": 15050
+   },
+   {
+    "audio_id": "2037081536566008",
+    "title": "Good Mornin'",
+    "display_artist": "Jumbo",
+    "duration_in_ms": 167741
+   },
+   {
+    "audio_id": "1891400918224519",
+    "title": "Like A Win (Instrumental)",
+    "display_artist": "Phury",
+    "duration_in_ms": 204188
+   },
+   {
+    "audio_id": "1524404852007456",
+    "title": "Kaadinte Karachil (Instrumental)",
+    "display_artist": "Veno Miss",
+    "duration_in_ms": 156804
+   },
+   {
+    "audio_id": "2269322619892125",
+    "title": "Run Away (feat. Kianna)",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 155302
+   }
+  ],
+  "Funny How Time Slips Away": [],
+  "Stayin Alive Bee Gees": [
+   {
+    "audio_id": "1719530634773795",
+    "title": "Disco Nights",
+    "display_artist": "Scott Dugdale",
+    "duration_in_ms": 101848
+   },
+   {
+    "audio_id": "883933086363434",
+    "title": "Feeling Alive",
+    "display_artist": "Tokay",
+    "duration_in_ms": 215605
+   },
+   {
+    "audio_id": "28473683348895849",
+    "title": "Rise Up",
+    "display_artist": "LAVLO",
+    "duration_in_ms": 51860
+   },
+   {
+    "audio_id": "489930667355436",
+    "title": "Mochi",
+    "display_artist": "HME",
+    "duration_in_ms": 224330
+   },
+   {
+    "audio_id": "209500281934992",
+    "title": "Droplets Of Light",
+    "display_artist": "Ross Lara",
+    "duration_in_ms": 241901
+   }
+  ],
+  "Dog Days Are Over Florence": [
+   {
+    "audio_id": "543435285330263",
+    "title": "Heatwave (Instrumental)",
+    "display_artist": "Sleeping Lion",
+    "duration_in_ms": 212110
+   }
+  ],
+  "All I Want for Christmas Is You": [
+   {
+    "audio_id": "779220141805623",
+    "title": "All I Want for Christmas Is You",
+    "display_artist": "Mariah Carey",
+    "duration_in_ms": 241562
+   },
+   {
+    "audio_id": "288476046623668",
+    "title": "We Wish You A Merry Christmas",
+    "display_artist": "Global Genius",
+    "duration_in_ms": 157530
+   },
+   {
+    "audio_id": "1242723717618500",
+    "title": "Candy Cane Lane (Reels Sound - Before & After)",
+    "display_artist": "Scott Dugdale",
+    "duration_in_ms": 31310
+   },
+   {
+    "audio_id": "1502210593693676",
+    "title": "Who I Was To You",
+    "display_artist": "Julia Gartha",
+    "duration_in_ms": 164270
+   },
+   {
+    "audio_id": "1822151564904328",
+    "title": "Murder Mystery",
+    "display_artist": "Sam Marshall",
+    "duration_in_ms": 188973
+   }
+  ],
+  "Last Christmas Wham": [
+   {
+    "audio_id": "322565551554019",
+    "title": "Deck The Halls (Jazz)",
+    "display_artist": "Global Genius",
+    "duration_in_ms": 141791
+   },
+   {
+    "audio_id": "431946618463145",
+    "title": "It's Christmas Time Again",
+    "display_artist": "Jonny Houlihan",
+    "duration_in_ms": 247153
+   },
+   {
+    "audio_id": "646691936902863",
+    "title": "What Christmas Means",
+    "display_artist": "Vanessa Campagna",
+    "duration_in_ms": 222601
+   },
+   {
+    "audio_id": "1141888927293516",
+    "title": "Christmastime In The City (feat. Sharkie J)",
+    "display_artist": "Neko Fuzz",
+    "duration_in_ms": 182110
+   },
+   {
+    "audio_id": "813709654702967",
+    "title": "A Jazzy Little Christmas",
+    "display_artist": "Daria Novo",
+    "duration_in_ms": 180144
+   }
+  ],
+  "End of Beginning Djo": [
+   {
+    "audio_id": "1194497828028033",
+    "title": "Minute Walk (feat. Dave Rampley)",
+    "display_artist": "Brian Withycombe",
+    "duration_in_ms": 224370
+   },
+   {
+    "audio_id": "1283258960031924",
+    "title": "Buzz (Instrumental)",
+    "display_artist": "Ross Lara",
+    "duration_in_ms": 120312
+   },
+   {
+    "audio_id": "1560578588014549",
+    "title": "Fire On The Dancefloor (feat. Dr Sley)",
+    "display_artist": "Afro Sound Machine",
+    "duration_in_ms": 240638
+   },
+   {
+    "audio_id": "1275012263040491",
+    "title": "Mud Flap Mountain",
+    "display_artist": "Lyle Workman",
+    "duration_in_ms": 249472
+   },
+   {
+    "audio_id": "4120940747916126",
+    "title": "The Best Beginning",
+    "display_artist": "Global Genius",
+    "duration_in_ms": 166015
+   }
+  ],
+  "Home Edward Sharpe": [
+   {
+    "audio_id": "989752062405061",
+    "title": "I Wanna 30s",
+    "display_artist": "Underskore Productions",
+    "duration_in_ms": 30000
+   },
+   {
+    "audio_id": "683376399926579",
+    "title": "I'm Home",
+    "display_artist": "Alex Blue",
+    "duration_in_ms": 270487
+   },
+   {
+    "audio_id": "1540203780902701",
+    "title": "Mistletoe Memories",
+    "display_artist": "Magnetic Sirens",
+    "duration_in_ms": 63010
+   },
+   {
+    "audio_id": "209062042977150",
+    "title": "Better Together (Sound Collection Mashup)",
+    "display_artist": "Marshall Rogalski",
+    "duration_in_ms": 132902
+   },
+   {
+    "audio_id": "276798959626784",
+    "title": "Swallow The Ocean (Instrumental)",
+    "display_artist": "Adam Selzer",
+    "duration_in_ms": 165307
+   }
+  ],
+  "The Night We Met Lord Huron": [
+   {
+    "audio_id": "884175553260987",
+    "title": "Soledad (Instrumental)",
+    "display_artist": "Emy Smith",
+    "duration_in_ms": 156430
+   },
+   {
+    "audio_id": "693181796214448",
+    "title": "In The Autumn Of Life",
+    "display_artist": "Ross Lara",
+    "duration_in_ms": 311877
+   },
+   {
+    "audio_id": "295558566895484",
+    "title": "Chopin Nocturne Op. 9 No.2 Lofi",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 200637
+   },
+   {
+    "audio_id": "1610691236946972",
+    "title": "Bloom",
+    "display_artist": "Ross Lara",
+    "duration_in_ms": 172205
+   },
+   {
+    "audio_id": "411904722559067",
+    "title": "Lost In The Moment",
+    "display_artist": "Global Genius",
+    "duration_in_ms": 191843
+   }
+  ],
+  "Aria Math": [
+   {
+    "audio_id": "2184450368300584",
+    "title": "It's Not Over Till It's Over",
+    "display_artist": "Tash",
+    "duration_in_ms": 193610
+   },
+   {
+    "audio_id": "1383912545569665",
+    "title": "You Can Do It",
+    "display_artist": "Global Genius",
+    "duration_in_ms": 157357
+   },
+   {
+    "audio_id": "1707622890176381",
+    "title": "Calore (Instrumental)",
+    "display_artist": "Riaga",
+    "duration_in_ms": 60050
+   },
+   {
+    "audio_id": "1287534618337699",
+    "title": "All For You",
+    "display_artist": "r_space",
+    "duration_in_ms": 194050
+   },
+   {
+    "audio_id": "1017770621139313",
+    "title": "Algorithm Hack",
+    "display_artist": "Afterlight",
+    "duration_in_ms": 62872
+   }
+  ],
+  "Vienna Billy Joel": [
+   {
+    "audio_id": "5884915104969011",
+    "title": "Pass Me By",
+    "display_artist": "Adam Griffith",
+    "duration_in_ms": 121550
+   },
+   {
+    "audio_id": "358252754903157",
+    "title": "Travel As You Will",
+    "display_artist": "Adam Selzer",
+    "duration_in_ms": 174586
+   },
+   {
+    "audio_id": "256311409013760",
+    "title": "Call It Destiny",
+    "display_artist": "Charlie Peacock",
+    "duration_in_ms": 177472
+   }
+  ],
+  "Tempo Perdido Legião Urbana": [
+   {
+    "audio_id": "219510472543369",
+    "title": "My Mood is Gratitude (WWWB)",
+    "display_artist": "Makana",
+    "duration_in_ms": 165960
+   },
+   {
+    "audio_id": "3321004108228868",
+    "title": "Voyaging (feat. Jacquire King, Spencer Thomson)",
+    "display_artist": "The K Club",
+    "duration_in_ms": 170499
+   },
+   {
+    "audio_id": "3149507141962688",
+    "title": "The End",
+    "display_artist": "Mark David Lee",
+    "duration_in_ms": 107557
+   },
+   {
+    "audio_id": "1062437307292398",
+    "title": "I Got A Feeling (feat. Kianna)",
+    "display_artist": "Giulio Cercato",
+    "duration_in_ms": 137137
+   }
+  ],
+  "Que País É Este Legião Urbana": [],
+  "Brasil Cazuza": [
+   {
+    "audio_id": "459382289450922",
+    "title": "Ukraine",
+    "display_artist": "Brian Withycombe",
+    "duration_in_ms": 169294
+   },
+   {
+    "audio_id": "2866249890273268",
+    "title": "Criminal Intent",
+    "display_artist": "Brent Bourgeois",
+    "duration_in_ms": 160988
+   }
+  ],
+  "Inútil Ultraje a Rigor": [],
+  "O Tempo Não Para Cazuza": [],
+  "(em alta, sem busca)": [
+   {
+    "audio_id": "218186538911105",
+    "title": "The Ecstasy of Gold - L'Estasi dell'Oro",
+    "display_artist": "Ennio Morricone",
+    "duration_in_ms": 203066
+   },
+   {
+    "audio_id": "333300583978221",
+    "title": "Interior Student Cafe",
+    "display_artist": "Maurice Jarre",
+    "duration_in_ms": 96333
+   },
+   {
+    "audio_id": "2073839156128914",
+    "title": "Atlantis (Sped Up Version)",
+    "display_artist": "Seafret, sped up + slowed",
+    "duration_in_ms": 212443
+   },
+   {
+    "audio_id": "675991622951253",
+    "title": "Back In Black",
+    "display_artist": "AC/DC",
+    "duration_in_ms": 256000
+   },
+   {
+    "audio_id": "873164670286638",
+    "title": "Aquel Nap ZzZz",
+    "display_artist": "Rauw Alejandro",
+    "duration_in_ms": 295038
+   },
+   {
+    "audio_id": "4222440554715903",
+    "title": "Christmas Cheer",
+    "display_artist": "Mandy Madison",
+    "duration_in_ms": 207120
+   },
+   {
+    "audio_id": "1587986566299714",
+    "title": "Solstice",
+    "display_artist": "Clásica Nova",
+    "duration_in_ms": 133760
+   },
+   {
+    "audio_id": "779220141805623",
+    "title": "All I Want for Christmas Is You",
+    "display_artist": "Mariah Carey",
+    "duration_in_ms": 241562
+   },
+   {
+    "audio_id": "775990388248999",
+    "title": "Somewhere in My Memory",
+    "display_artist": "The City of Prague Philharmonic Orchestra, Crouch End Festival Chorus",
+    "duration_in_ms": 201573
+   },
+   {
+    "audio_id": "380082935887878",
+    "title": "Doe Eyes (Love Theme from the Bridges of Madison County)",
+    "display_artist": "Lennie Niehaus, Clint Eastwood",
+    "duration_in_ms": 65493
+   },
+   {
+    "audio_id": "145836012925280",
+    "title": "Santa Claus Llegó a La Ciudad",
+    "display_artist": "Luis Miguel",
+    "duration_in_ms": 115893
+   },
+   {
+    "audio_id": "1682838858504321",
+    "title": "Feliz Navidad",
+    "display_artist": "Boney M.",
+    "duration_in_ms": 188426
+   },
+   {
+    "audio_id": "1504185981592554",
+    "title": "The End Of The World (From “Avengers: Doomsday”)",
+    "display_artist": "SIENNA SPIRO",
+    "duration_in_ms": 171493
+   },
+   {
+    "audio_id": "1415419653921212",
+    "title": "Poropo Poropopon (feat. Parrilla de Jerez)",
+    "display_artist": "Esperanza Fernádez, Coro de Villancicos de Caja San Fernando",
+    "duration_in_ms": 211333
+   },
+   {
+    "audio_id": "1534165014381088",
+    "title": "Deck the Halls (Orchestral Edition)",
+    "display_artist": "Classic Christmas Music",
+    "duration_in_ms": 139784
+   },
+   {
+    "audio_id": "1577833376736579",
+    "title": "Todo Es Posible En Navidad",
+    "display_artist": "David Bisbal",
+    "duration_in_ms": 211840
+   },
+   {
+    "audio_id": "1398377865561423",
+    "title": "Santa Mouse",
+    "display_artist": "T. Kyle",
+    "duration_in_ms": 167630
+   },
+   {
+    "audio_id": "1402414611942108",
+    "title": "The Good, the Bad and the Ugly",
+    "display_artist": "Luca Artioli, Cult Movie Orchestra",
+    "duration_in_ms": 169920
+   },
+   {
+    "audio_id": "408954803191644",
+    "title": "Forever Young (2019 Remaster)",
+    "display_artist": "Alphaville",
+    "duration_in_ms": 226000
+   },
+   {
+    "audio_id": "419419575498186",
+    "title": "Clint Eastwood",
+    "display_artist": "Gorillaz, Del The Funky Homosapien",
+    "duration_in_ms": 340920
+   },
+   {
+    "audio_id": "1425589546287095",
+    "title": "Futile Devices (Slowed Instrumental)",
+    "display_artist": "Valenca, Tonyrz",
+    "duration_in_ms": 143422
+   },
+   {
+    "audio_id": "1872656819429080",
+    "title": "Jingle Bells",
+    "display_artist": "Brent Bourgeois",
+    "duration_in_ms": 62000
+   },
+   {
+    "audio_id": "944456601590030",
+    "title": "Merry Christmas",
+    "display_artist": "Vladimir Takinov",
+    "duration_in_ms": 105834
+   },
+   {
+    "audio_id": "3886749604877519",
+    "title": "saber de ti",
+    "display_artist": "Hey Kid",
+    "duration_in_ms": 171124
+   },
+   {
+    "audio_id": "413303869244014",
+    "title": "Christmas (Baby Please Come Home)",
+    "display_artist": "Michael Bublé",
+    "duration_in_ms": 189794
+   }
+  ]
  },
  "limite_publicacao": [
   {
