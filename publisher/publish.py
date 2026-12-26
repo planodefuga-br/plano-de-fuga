@@ -9,6 +9,7 @@ Env:
   DRY_RUN    "1" = só testa: confere a conta, busca o áudio e grava publisher/teste.json
 
 No manifest, um Reel pode ter:
+  "teste": true  publica como Reel de teste (trial_params); "graduacao": "MANUAL" ou "SS_PERFORMANCE"
   "audio": {"busca": "Happy Nation", "volume_audio": 100, "volume_video": 0}
 Se a Audio API achar a música, ela é anexada (e o som do vídeo vai a volume_video).
 Se não achar, o Reel sai com a faixa que já está embutida no MP4.
@@ -96,7 +97,12 @@ def publish(ig, post):
         c = call("POST", f"{ig}/media", media_type="CAROUSEL", children=",".join(kids), caption=post["caption"])["id"]
         wait_ready(c)
     elif post["type"] == "reel":
-        params = dict(media_type="REELS", video_url=f"{BASE}/{post['media'][0]}", caption=post["caption"], share_to_feed="true")
+        params = dict(media_type="REELS", video_url=f"{BASE}/{post['media'][0]}", caption=post["caption"])
+        if post.get("teste"):
+            # Reel de teste: só quem não segue vê. Se a conta não puder, dá erro e não sai como Reel normal.
+            params["trial_params"] = json.dumps({"graduation_strategy": post.get("graduacao", "MANUAL")})
+        else:
+            params["share_to_feed"] = "true"
         a = post.get("audio")
         if a:
             try:
@@ -126,6 +132,15 @@ def teste():
     try:
         ig, user, page = conta_instagram()
         out.update(conta=user, pagina=page, ok_conta=True)
+        try:
+            out["perfil"] = call("GET", ig, fields="followers_count,media_count")
+        except Exception as e:
+            out["perfil"] = "ERRO: " + str(e)[:300]
+        try:
+            r = call("GET", "ig_audio", audio_type="original_sound", user_id=ig).get("data", [])
+            out["audio_original"] = len(r)
+        except Exception as e:
+            out["audio_original"] = "ERRO: " + str(e)[:300]
         out["audio"] = {}
         for busca in [AUDIO_TESTE, "Ace of Base", "Happy Nation Ace of Base", None]:
             chave = busca or "(em alta, sem busca)"
