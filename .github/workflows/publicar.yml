@@ -19,6 +19,7 @@ concurrency: publicar
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }  # pega o estado mais novo, pra não repetir post
@@ -29,11 +30,4 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           PAGES_URL: ${{ vars.PAGES_URL || 'https://planodefuga-br.github.io/plano-de-fuga' }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
-        run: python publisher/publish.py
-      - name: Salvar estado e resultado do teste
-        if: always()
-        run: |
-          git config user.name "plano-de-fuga-bot"
-          git config user.email "bot@users.noreply.github.com"
-          for f in publisher/state.json publisher/teste.json; do [ -f "$f" ] && git add "$f"; done; true
-          git diff --cached --quiet || (git commit -m "estado de publicação" && for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 5; done)
+        run: bash publisher/vigia.sh
