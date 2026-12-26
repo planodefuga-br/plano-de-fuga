@@ -15,6 +15,7 @@ on:
     paths: ["docs/manifest.json"]
 permissions:
   contents: write
+  actions: write  # liga o próximo turno
 concurrency: publicar
 jobs:
   publicar:
@@ -28,6 +29,7 @@ jobs:
       - name: Publicar o que já está na hora (ou só testar)
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
           PAGES_URL: ${{ vars.PAGES_URL || 'https://planodefuga-br.github.io/plano-de-fuga' }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
         run: bash publisher/vigia.sh
