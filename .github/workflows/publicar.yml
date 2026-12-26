@@ -21,6 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }  # pega o estado mais novo, pra não repetir post
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Publicar o que já está na hora (ou só testar)
