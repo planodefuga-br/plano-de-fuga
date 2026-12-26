@@ -126,6 +126,40 @@ def publish(ig, post):
     return call("POST", f"{ig}/media_publish", creation_id=c)["id"]
 
 
+def variantes_audio(ig):
+    """Diagnóstico: a busca de música volta vazia. Tenta outras versões da API e o token da página. Não guarda token."""
+    res = {}
+    tokens = {"usuario": TOKEN}
+    try:
+        for p in call("GET", "me/accounts", fields="access_token,instagram_business_account").get("data", []):
+            if (p.get("instagram_business_account") or {}).get("id") == ig:
+                tokens["pagina"] = p.get("access_token")
+        res["permissoes"] = [x["permission"] for x in call("GET", "me/permissions").get("data", []) if x.get("status") == "granted"]
+    except Exception as e:
+        res["erro_preparo"] = str(e)[:200]
+    for v in ("v22.0", "v24.0", "v25.0", "v26.0"):
+        for nome, tk in tokens.items():
+            for q in ("love", None):
+                par = {"audio_type": "music", "user_id": ig, "access_token": tk}
+                if q:
+                    par["search_query"] = q
+                url = f"https://graph.facebook.com/{v}/ig_audio?" + urllib.parse.urlencode(par)
+                try:
+                    with urllib.request.urlopen(url, timeout=40) as r:
+                        d = json.loads(r.read())
+                    itens = d.get("data", [])
+                    res[f"{v} {nome} {q}"] = [f"{x.get('title')} - {x.get('display_artist')}" for x in itens[:5]] or ("vazio; chaves: " + ",".join(d.keys()))
+                except urllib.error.HTTPError as e:
+                    try:
+                        m = json.loads(e.read()).get("error", {})
+                        res[f"{v} {nome} {q}"] = f"ERRO {e.code}/{m.get('code')}/{m.get('error_subcode')}: {str(m.get('message'))[:160]}"
+                    except Exception:
+                        res[f"{v} {nome} {q}"] = f"ERRO {e.code}"
+                except Exception as e:
+                    res[f"{v} {nome} {q}"] = "ERRO " + type(e).__name__
+    return res
+
+
 def teste():
     """Modo só testar: não publica nada, grava o diagnóstico em publisher/teste.json."""
     out = {"quando": dt.datetime.now(dt.timezone.utc).isoformat(), "token_presente": bool(TOKEN)}
@@ -141,6 +175,7 @@ def teste():
             out["audio_original"] = len(r)
         except Exception as e:
             out["audio_original"] = "ERRO: " + str(e)[:300]
+        out["variantes"] = variantes_audio(ig)
         out["audio"] = {}
         for busca in [AUDIO_TESTE, "Ace of Base", "Happy Nation Ace of Base", None]:
             chave = busca or "(em alta, sem busca)"
