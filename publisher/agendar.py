@@ -9,7 +9,7 @@ import argparse, datetime as dt, json, pathlib, re, shutil, subprocess, sys
 R = pathlib.Path(__file__).resolve().parents[1]
 MANIFEST = R / "docs" / "manifest.json"
 BRT = dt.timezone(dt.timedelta(hours=-3))
-HORARIOS = [(9, 0), (12, 0), (13, 30), (15, 0), (18, 0), (19, 30), (21, 0)]
+HORARIOS = [(9, 0), (12, 0), (15, 0), (18, 0), (19, 30), (21, 0)]  # 6 por dia
 
 
 def git(*a, ok=False):

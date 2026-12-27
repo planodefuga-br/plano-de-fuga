@@ -842,7 +842,7 @@
   "id": "k8-primeira-viagem",
   "type": "carousel",
   "auto": true,
-  "publish_at": "2026-12-31T18:00:00Z",
+  "publish_at": "2026-12-31T22:30:00Z",
   "caption": "Pra onde vai ser a tua? E se já foi, o que você avisaria pra quem vai agora?\n\n#viajarsozinho #viagem #planodefuga",
   "media": [
    "k8-primeira-viagem/01.jpg",
@@ -937,6 +937,431 @@
    "audio_id": "333300583978221",
    "title": "Interior Student Cafe",
    "display_artist": "Maurice Jarre",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-39-passaporte",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-28T22:30:00Z",
+  "caption": "Teu passaporte tá em dia ou vencido na gaveta?\n\nA Itália e a Espanha estão em 4º no ranking, Portugal em 5º e o Brasil em 16º.\n\nFonte: Henley Passport Index 2026.\n\n#passaporte #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-39-passaporte.mp4"
+  ],
+  "audio": {
+   "audio_id": "419419575498186",
+   "title": "Clint Eastwood",
+   "display_artist": "Gorillaz",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-40-brasileiros-fora",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-29T22:30:00Z",
+  "caption": "Você conhece alguém em qual desses países? Marca a pessoa.\n\nFonte: Itamaraty, estimativa de 2025.\n\n#brasileirosnoexterior #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-40-brasileiros-fora.mp4"
+  ],
+  "audio": {
+   "audio_id": "1504185981592554",
+   "title": "The End Of The World",
+   "display_artist": "SIENNA SPIRO",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-45-fuso",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-30T22:30:00Z",
+  "caption": "Quem é a primeira pessoa que você liga quando acontece alguma coisa boa?\n\nVale pro horário de inverno na Europa. De fim de março a fim de outubro, soma mais 1 hora.\n\n#fusohorario #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-45-fuso.mp4"
+  ],
+  "audio": {
+   "audio_id": "333300583978221",
+   "title": "Interior Student Cafe",
+   "display_artist": "Maurice Jarre",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-49-virada",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-31T18:00:00Z",
+  "caption": "Marca quem vai entrar em 2027 antes de você.\n\n#anonovo #reveillon #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-49-virada.mp4"
+  ],
+  "audio": {
+   "audio_id": "408954803191644",
+   "title": "Forever Young (2019 Remaster)",
+   "display_artist": "Alphaville",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-41-licenca-pai",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-01T12:00:00Z",
+  "caption": "Hoje a licença do pai no Brasil passou de 5 pra 10 dias. Vai pra 15 em 2028 e pode chegar a 20 em 2029.\n\nVocê acha pouco ou tá bom assim?\n\nFontes: Lei 15.371/2026 e TalentUp (comparação da União Europeia em 2026).\n\n#paternidade #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-41-licenca-pai.mp4"
+  ],
+  "audio": {
+   "audio_id": "1425589546287095",
+   "title": "Futile Devices (Slowed Instrumental)",
+   "display_artist": "Valenca, Tonyrz",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-56-primeiro-mes",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-01T18:00:00Z",
+  "caption": "Quem já mora fora: em que mês a cidade começou a parecer tua?\n\n#morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-56-primeiro-mes.mp4"
+  ],
+  "audio": {
+   "audio_id": "380082935887878",
+   "title": "Doe Eyes",
+   "display_artist": "Lennie Niehaus, Clint Eastwood",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-60-italiano",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-01T21:00:00Z",
+  "caption": "Qual palavra italiana já te enganou?\n\nBônus: \"caldo\" quer dizer quente.\n\n#italiano #italia #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-60-italiano.mp4"
+  ],
+  "audio": {
+   "audio_id": "1402414611942108",
+   "title": "The Good, the Bad and the Ugly",
+   "display_artist": "Luca Artioli",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-42-gasolina",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-01T22:30:00Z",
+  "caption": "Quanto tá a gasolina aí na tua cidade?\n\nA conta usa o salário mínimo bruto de 2027, com o ano inteiro dividido por 12, e o preço médio do litro em dezembro: R$ 6,45 no Brasil, 1,83 euro em Portugal e 1,43 na Espanha.\n\nFontes: ANP e Boletim Petrolífero da Comissão Europeia.\n\n#gasolina #salariominimo #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-42-gasolina.mp4"
+  ],
+  "audio": {
+   "audio_id": "675991622951253",
+   "title": "Back In Black",
+   "display_artist": "AC/DC",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-64-pronto",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-02T00:00:00Z",
+  "caption": "O que ainda te segura? Pode ser sincero.\n\n#morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-64-pronto.mp4"
+  ],
+  "audio": {
+   "audio_id": "1504185981592554",
+   "title": "The End Of The World",
+   "display_artist": "SIENNA SPIRO",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-54-tamanho",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-02T12:00:00Z",
+  "caption": "Qual estado do Brasil você achava menor que Portugal?\n\nFontes: IBGE e Eurostat, em valores arredondados.\n\n#geografia #portugal #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-54-tamanho.mp4"
+  ],
+  "audio": {
+   "audio_id": "2073839156128914",
+   "title": "Atlantis (Sped Up Version)",
+   "display_artist": "Seafret",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-48-voos",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-02T18:00:00Z",
+  "caption": "Se você tivesse um fim de semana livre em Lisboa, ia pra qual?\n\nSão tempos aproximados de voo direto.\n\n#lisboa #viagem #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-48-voos.mp4"
+  ],
+  "audio": {
+   "audio_id": "419419575498186",
+   "title": "Clint Eastwood",
+   "display_artist": "Gorillaz",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-46-ferias",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-02T21:00:00Z",
+  "caption": "Quantos dias de férias você tirou de verdade em 2026?\n\nNos Estados Unidos, a lei federal não obriga a empresa a dar férias pagas. Em Portugal são 22 dias úteis.\n\nFontes: CLT, Estatuto dos Trabalhadores da Espanha e regra da União Europeia (mínimo de 4 semanas).\n\n#ferias #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-46-ferias.mp4"
+  ],
+  "audio": {
+   "audio_id": "333300583978221",
+   "title": "Interior Student Cafe",
+   "display_artist": "Maurice Jarre",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-63-feijao",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-02T22:30:00Z",
+  "caption": "Qual comida ia te fazer chorar no mercado?\n\n#morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-63-feijao.mp4"
+  ],
+  "audio": {
+   "audio_id": "380082935887878",
+   "title": "Doe Eyes",
+   "display_artist": "Lennie Niehaus, Clint Eastwood",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-61-sol-inverno",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-03T00:00:00Z",
+  "caption": "Você aguentaria escurecer às 4 da tarde?\n\nSão horários aproximados.\n\n#inverno #europa #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-61-sol-inverno.mp4"
+  ],
+  "audio": {
+   "audio_id": "3886749604877519",
+   "title": "saber de ti",
+   "display_artist": "Hey Kid",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-57-populacao",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-03T12:00:00Z",
+  "caption": "Quem veio de São Paulo pra Portugal: sentiu falta do barulho ou não?\n\nA Grande São Paulo tem uns 21 milhões de pessoas. Portugal tem perto de 11.\n\nFontes: IBGE e INE.\n\n#saopaulo #portugal #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-57-populacao.mp4"
+  ],
+  "audio": {
+   "audio_id": "218186538911105",
+   "title": "The Ecstasy of Gold",
+   "display_artist": "Ennio Morricone",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-59-espanhol",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-03T18:00:00Z",
+  "caption": "Qual foi a tua maior gafe em portunhol?\n\nBônus: \"embarazada\" quer dizer grávida.\n\n#espanhol #espanha #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-59-espanhol.mp4"
+  ],
+  "audio": {
+   "audio_id": "1402414611942108",
+   "title": "The Good, the Bad and the Ugly",
+   "display_artist": "Luca Artioli",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-47-frio",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-03T21:00:00Z",
+  "caption": "Manda pro teu tio que diz que você vai congelar.\n\nÉ a média das mínimas de janeiro em Lisboa e de julho em Curitiba, entre 1991 e 2020. Dentro de casa é outra história: muita casa em Portugal não tem aquecimento.\n\nFontes: IPMA e INMET.\n\n#lisboa #curitiba #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-47-frio.mp4"
+  ],
+  "audio": {
+   "audio_id": "1425589546287095",
+   "title": "Futile Devices (Slowed Instrumental)",
+   "display_artist": "Valenca, Tonyrz",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-44-quarto",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-03T22:30:00Z",
+  "caption": "Quanto custa um quarto na tua cidade? Escreve aqui pra gente comparar.\n\nÉ o valor mediano em casa compartilhada no terceiro trimestre de 2026.\n\nFonte: Idealista.\n\n#portugal #aluguel #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-44-quarto.mp4"
+  ],
+  "audio": {
+   "audio_id": "333300583978221",
+   "title": "Interior Student Cafe",
+   "display_artist": "Maurice Jarre",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-55-schengen",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-04T00:00:00Z",
+  "caption": "Qual seria o primeiro?\n\nVale pra passear nos países do espaço Schengen, por até 90 dias a cada 180. Pra trabalhar em outro país, precisa da autorização de lá.\n\nFonte: Comissão Europeia.\n\n#schengen #portugal #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-55-schengen.mp4"
+  ],
+  "audio": {
+   "audio_id": "408954803191644",
+   "title": "Forever Young (2019 Remaster)",
+   "display_artist": "Alphaville",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-50-jornada",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-04T12:00:00Z",
+  "caption": "Quantas horas você trabalha de verdade por semana?\n\nNo Brasil, o limite caiu de 44 pra 42 em 16 de dezembro e vai pra 40 em dezembro de 2027. Na Espanha, a proposta de 37,5 foi rejeitada no Congresso.\n\nFontes: Ministério do Trabalho e Emprego e Estatuto dos Trabalhadores da Espanha.\n\n#jornadadetrabalho #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-50-jornada.mp4"
+  ],
+  "audio": {
+   "audio_id": "675991622951253",
+   "title": "Back In Black",
+   "display_artist": "AC/DC",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-53-distancias",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-04T15:00:00Z",
+  "caption": "Qual é a viagem mais longa que você já fez sem sair do teu estado?\n\n#viagem #europa #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-53-distancias.mp4"
+  ],
+  "audio": {
+   "audio_id": "2073839156128914",
+   "title": "Atlantis (Sped Up Version)",
+   "display_artist": "Seafret",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-51-etias",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-04T18:00:00Z",
+  "caption": "É o ETIAS, uma autorização pela internet pra quem viaja sem visto. Não é visto.\n\nO básico:\nCusta 20 euros. Menor de 18 e maior de 70 não pagam\nVale por 3 anos, ou até o passaporte vencer\nA previsão é começar entre abril e junho de 2027, ainda sem dia marcado\n\nHoje ninguém consegue pedir. Se um site já tá cobrando, é golpe.\n\nManda pra quem tem viagem marcada.\n\nFonte: Comissão Europeia. O único site oficial é travel-europe.europa.eu/etias\n\n#etias #europa #viagem #planodefuga",
+  "media": [
+   "reels/r-51-etias.mp4"
+  ],
+  "audio": {
+   "audio_id": "419419575498186",
+   "title": "Clint Eastwood",
+   "display_artist": "Gorillaz",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-58-pt-pt",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-04T21:00:00Z",
+  "caption": "Qual palavra de Portugal te deixou perdido?\n\n#portugal #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-58-pt-pt.mp4"
+  ],
+  "audio": {
+   "audio_id": "1402414611942108",
+   "title": "The Good, the Bad and the Ugly",
+   "display_artist": "Luca Artioli",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-43-vida",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-04T22:30:00Z",
+  "caption": "Se você ganhasse 7 anos a mais, fazia o quê?\n\nO dado do Brasil é de 2025 e os da Europa são de 2024.\n\nFontes: IBGE e OCDE.\n\n#expectativadevida #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-43-vida.mp4"
+  ],
+  "audio": {
+   "audio_id": "3886749604877519",
+   "title": "saber de ti",
+   "display_artist": "Hey Kid",
+   "volume_audio": 100,
+   "volume_video": 1
+  }
+ },
+ {
+  "id": "r-62-sol-verao",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-05T00:00:00Z",
+  "caption": "O que você faria com esse tempo de sol depois do trabalho?\n\nSão horários aproximados.\n\n#verao #europa #morarfora #sairdobrasil #planodefuga",
+  "media": [
+   "reels/r-62-sol-verao.mp4"
+  ],
+  "audio": {
+   "audio_id": "380082935887878",
+   "title": "Doe Eyes",
+   "display_artist": "Lennie Niehaus, Clint Eastwood",
    "volume_audio": 100,
    "volume_video": 1
   }
