@@ -1405,5 +1405,15 @@
   "media": [
    "reels/y-imobiliaria.mp4"
   ]
+ },
+ {
+  "id": "y-vida-mediana",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-03T01:00:00Z",
+  "caption": "Você trocaria a chance de ficar muito bem de vida por mais segurança e menos preocupação?\n\n#morarfora #europa #qualidadedevida #planodefuga",
+  "media": [
+   "reels/y-vida-mediana.mp4"
+  ]
  }
 ]
