@@ -1385,5 +1385,15 @@
   "media": [
    "reels/y-vender-tudo.mp4"
   ]
+ },
+ {
+  "id": "y-escassez-europa",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-31T01:00:00Z",
+  "caption": "Um prato na Itália sai por 15 a 25 euros. No Brasil, o self-service citado no vídeo custa vinte e poucos reais, à vontade.\n\nVocê abriria mão disso pra morar fora?\n\n#italia #custodevida #morarfora #brasileirosnaeuropa #planodefuga",
+  "media": [
+   "reels/y-escassez-europa.mp4"
+  ]
  }
 ]
