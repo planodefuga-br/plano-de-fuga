@@ -1375,5 +1375,15 @@
   "media": [
    "reels/y-poder-de-compra.mp4"
   ]
+ },
+ {
+  "id": "y-vender-tudo",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-30T01:00:00Z",
+  "caption": "Emprego, família, amigos e rotina: olhe os quatro antes de vender tudo.\n\nSe não sobra dinheiro no fim do mês, se a segurança preocupa ou se dá vontade de viver outra coisa, vale ir.\n\n#sairdobrasil #morarfora #intercambio #planodefuga",
+  "media": [
+   "reels/y-vender-tudo.mp4"
+  ]
  }
 ]
