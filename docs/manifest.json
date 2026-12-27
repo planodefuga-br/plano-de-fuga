@@ -1395,5 +1395,15 @@
   "media": [
    "reels/y-escassez-europa.mp4"
   ]
+ },
+ {
+  "id": "y-imobiliaria",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2027-01-02T01:00:00Z",
+  "caption": "Já precisou mandar e-mail só pra conseguir ser atendido numa imobiliária?\n\nNeste caso, na Europa, a resposta chegou dois dias depois.\n\n#morarfora #europa #aluguel #planodefuga",
+  "media": [
+   "reels/y-imobiliaria.mp4"
+  ]
  }
 ]
