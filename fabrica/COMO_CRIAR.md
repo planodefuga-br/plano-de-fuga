@@ -67,3 +67,11 @@ O repositório é público. Nada de nome, rosto, contato, cidade onde mora, facu
 ## Fundos novos
 
 Se o dono mandar foto ou vídeo pra usar de fundo: foto vira JPG 1188x2112 em `fundos/`, vídeo vira MP4 1080x1920 sem som, de 5 a 10 segundos, em `clipes/`. Sem metadados (GPS), sem HDR, sem placa de carro, criança, rosto ou endereço.
+
+## Carrossel e prioridade (28/12/2026, pedido do dono)
+
+- Menos Reel de frase boba. Mais carrossel com informação útil, mais corte dos vídeos falados e mais viagem.
+- Carrossel: escreva o JSON e rode `python3 fabrica/carrossel.py lote.json PASTA`. O formato está no topo do arquivo. Sai uma folha `aprovar-*.jpg` por carrossel, já com a legenda. Só entra na fila depois do ok.
+- Na fila, carrossel é `"type": "carousel"`, com `"media"` em `docs/<id>/01.jpg` em diante (sem `docs/` no caminho). Ids começam com `k` e número.
+- Horários: 20h é do corte de vídeo falado (`y-`). 12h e 18h são de carrossel e viagem. Frase curta fica com 9h, 15h e 22h.
+- Cortes falados: do assunto menos polêmico pro mais polêmico. Junte trechos de partes diferentes, com ritmo rápido. Nada de fala contínua e longa.
