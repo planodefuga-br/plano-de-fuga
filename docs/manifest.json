@@ -1425,5 +1425,15 @@
   "media": [
    "reels/y-brasil-na-frente.mp4"
   ]
+ },
+ {
+  "id": "y-date-tiraspol",
+  "type": "reel",
+  "auto": true,
+  "publish_at": "2026-12-29T16:30:00Z",
+  "caption": "Quem você levaria pra esse date?\n\nÉ Tiraspol, capital da Transnístria. Tem governo, moeda e fronteira próprios, mas nenhum país da ONU reconhece. Pro resto do mundo, você está na Moldávia.\n\n#transnistria #tiraspol #viagem #lesteeuropeu #planodefuga",
+  "media": [
+   "reels/y-date-tiraspol.mp4"
+  ]
  }
 ]
