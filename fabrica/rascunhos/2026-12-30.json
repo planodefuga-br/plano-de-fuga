@@ -1,0 +1,166 @@
+[
+ {
+  "id": "a-horas-estudante",
+  "fundo": "fundos/porto-predios.jpg",
+  "titulo": "Quantas horas por semana o estudante pode trabalhar?",
+  "linhas": [
+   [
+    "🇳🇱",
+    "Holanda: 16"
+   ],
+   [
+    "🇩🇪",
+    "Alemanha: 20"
+   ],
+   [
+    "🇮🇪",
+    "Irlanda: 20"
+   ],
+   [
+    "🇪🇸",
+    "Espanha: 30"
+   ]
+  ],
+  "fim": "Confere isso antes de contar com o salário.",
+  "legenda": "Dá pra viver com 20 horas por semana?\n\nÉ o limite durante as aulas, pra quem não tem passaporte europeu. Nas férias muda: na Irlanda vai a 40 horas, e na Holanda dá pra trabalhar em tempo integral em junho, julho e agosto, em vez das 16 horas. A Alemanha também conta por ano: 140 dias inteiros. A França usa só o total do ano, 964 horas.\n\nFontes: Make it in Germany, UCD, Universidade de Utrecht, Trabajar por el Mundo e Service-Public.\n\n#estudarfora #mestradonoexterior #planodefuga",
+  "musica": "Interior Student Cafe",
+  "dados": [
+   {
+    "url": "https://www.uu.nl/en/education/welcome-to-utrecht/student-life/working-whilst-studying",
+    "diz": "16 h por semana ou integral em junho, julho e agosto (2026)"
+   },
+   {
+    "url": "https://www.make-it-in-germany.com/en/looking-for-foreign-professionals/entering/admission-labour-market/students/print",
+    "diz": "20 h por semana nas aulas; 140 dias por ano (2026)"
+   },
+   {
+    "url": "https://www.ucd.ie/global/studentexperience/workinginireland/",
+    "diz": "20 h nas aulas, 40 h nas férias"
+   },
+   {
+    "url": "https://trabajarporelmundo.org/visado-estudiante-espana/",
+    "diz": "até 30 h por semana (novembro de 2026)"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713?lang=fr",
+    "diz": "964 h por ano"
+   }
+  ]
+ },
+ {
+  "id": "a-salario-medio",
+  "fundo": "fundos/geres-represa.jpg",
+  "titulo": "Qual é o salário médio na Europa, por mês?",
+  "linhas": [
+   [
+    "🇱🇺",
+    "Luxemburgo: € 7.134"
+   ],
+   [
+    "🇩🇪",
+    "Alemanha: € 4.697"
+   ],
+   [
+    "🇪🇸",
+    "Espanha: € 2.927"
+   ],
+   [
+    "🇮🇹",
+    "Itália: € 2.851"
+   ],
+   [
+    "🇵🇹",
+    "Portugal: € 2.184"
+   ]
+  ],
+  "fim": "Portugal paga menos da metade da Alemanha.",
+  "legenda": "Qual desses países você escolheria só pelo salário?\n\nÉ a média bruta de 2025, antes do imposto, com o ano dividido por 12 e o salário de meio período ajustado pra tempo integral. A média da União Europeia deu 3.455 euros.\n\nFonte: Eurostat (novembro de 2026).\n\n#salario #trabalharnaeuropa #morarfora #planodefuga",
+  "musica": "The Good, the Bad and the Ugly",
+  "dados": [
+   {
+    "url": "https://api.agentdatahub.de/tables/eurostat.nama_10_fte/EU27",
+    "diz": "Eurostat nama_10_fte 2025, por ano: LU 85.609, DE 56.360, ES 35.125, IT 34.213, PT 26.202, UE 41.464"
+   },
+   {
+    "url": "https://www.indexbox.io/blog/eu-average-full-time-salary-reached-41464-in-2025-eurostat-data-shows/",
+    "diz": "mesmos valores, menos Portugal"
+   }
+  ]
+ },
+ {
+  "id": "a-ingles-ranking",
+  "fundo": "fundos/porto-canal.jpg",
+  "titulo": "Em que lugar cada país fica no ranking de inglês?",
+  "linhas": [
+   [
+    "🇩🇪",
+    "Alemanha: 4º"
+   ],
+   [
+    "🇵🇹",
+    "Portugal: 7º"
+   ],
+   [
+    "🇪🇸",
+    "Espanha: 33º"
+   ],
+   [
+    "🇫🇷",
+    "França: 36º"
+   ],
+   [
+    "🇧🇷",
+    "Brasil: 73º"
+   ]
+  ],
+  "fim": "Na Espanha e na França, aprende a língua antes de ir.",
+  "legenda": "Teu inglês aguenta uma entrevista de emprego hoje?\n\nO ranking tem 117 países e regiões onde o inglês não é a língua principal. A Suécia ficou em primeiro. A nota vem de quem fez o teste online da EF em 2025, então não é uma amostra da população inteira.\n\nFonte: EF English Proficiency Index 2026.\n\n#ingles #trabalharfora #morarfora #planodefuga",
+  "musica": "Clint Eastwood",
+  "dados": [
+   {
+    "url": "https://www.ef.edu/assetscdn/cefcom-epi-site/reports/2026/ef-epi-2026-english.pdf",
+    "diz": "EF EPI 2026: Alemanha 4, Portugal 7, Espanha 33, França 36, Brasil 73, de 117"
+   }
+  ]
+ },
+ {
+  "id": "a-taxa-turistica",
+  "fundo": "fundos/madri-ponte.jpg",
+  "titulo": "Quanto cada cidade cobra de taxa de turista por noite?",
+  "linhas": [
+   [
+    "🇵🇹",
+    "Lisboa: € 4"
+   ],
+   [
+    "🇮🇹",
+    "Milão: € 5"
+   ],
+   [
+    "🇪🇸",
+    "Barcelona: € 8,40"
+   ],
+   [
+    "🇫🇷",
+    "Paris: € 8,45"
+   ],
+   [
+    "🇳🇱",
+    "Amsterdã: 16% da diária"
+   ]
+  ],
+  "fim": "Hotel 4 estrelas, por pessoa. Em Amsterdã, a conta é por quarto.",
+  "legenda": "Você já levou susto com essa taxa no check-in?\n\nSão os valores de janeiro de 2027 pra hotel 4 estrelas. Em Amsterdã a conta é sobre o preço do quarto, e a taxa era de 12,5% até dezembro. Em Barcelona sobe 1 euro em abril. Lisboa cobra no máximo 7 noites.\n\nFonte: Mappr (atualizado em 23/12/2026).\n\n#viajarpelaeuropa #dicasdeviagem #planodefuga",
+  "musica": "Back In Black",
+  "dados": [
+   {
+    "url": "https://www.mappr.co/europe-tourist-taxes/",
+    "diz": "valores por cidade e mudanças de 2027"
+   },
+   {
+    "url": "https://travelnoire.com/amsterdam-tourist-tax-2027",
+    "diz": "Amsterdã passa de 12,5% pra 16% em janeiro de 2027"
+   }
+  ]
+ }
+]

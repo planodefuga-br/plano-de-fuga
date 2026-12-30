@@ -1,0 +1,469 @@
+[
+ {
+  "id": "k9-depois-do-mestrado",
+  "caption": "Em qual desses países você faria o mestrado?\n\nA permissão é pra quem se formou lá e não tem passaporte europeu. Na Irlanda são 12 meses, renováveis por mais 12. Na França, o emprego tem que ter relação com o curso e pagar mais de 2.846 euros brutos por mês.\n\nAs fotos são de Portugal e da Espanha.\n\nFontes: Make it in Germany, IND (Holanda), UCD (Irlanda), Ministerio de Inclusión (Espanha) e Service-Public (França), consultados em 30/12/2026.\n\n#mestradonoexterior #estudarfora #trabalharnaeuropa #planodefuga",
+  "dados": [
+   "https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany/prospects-after",
+   "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+   "https://www.ucd.ie/global/studentexperience/thirdlevelgraduateprogramme-stamp1gpermission/",
+   "https://www.inclusion.gob.es/web/migraciones/w/20.-autorizacion-de-residencia-para-busqueda-de-empleo-o-inicio-de-proyecto-empresarial",
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=fr"
+  ],
+  "slides": [
+   {
+    "foto": "porto-predios",
+    "topo": "Terminou o mestrado na Europa. Quanto tempo você pode ficar pra achar emprego?",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-parque",
+    "topo": "Alemanha",
+    "num": "18 meses",
+    "sub": "Enquanto procura, pode trabalhar em qualquer coisa.",
+    "b": "🇩🇪",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-represa",
+    "topo": "Irlanda",
+    "num": "24 meses",
+    "sub": "Pode trabalhar em tempo integral, até 40 horas por semana.",
+    "b": "🇮🇪",
+    "y": 0.5
+   },
+   {
+    "foto": "porto-canal",
+    "topo": "Holanda",
+    "num": "12 meses",
+    "sub": "Trabalho liberado. Dá pra pedir até 3 anos depois de formado.",
+    "b": "🇳🇱",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-rua-pedra",
+    "topo": "França",
+    "num": "12 meses",
+    "sub": "Pode trabalhar, mas só na tua área e ganhando mais de 2.846 euros brutos.",
+    "b": "🇫🇷",
+    "y": 0.5
+   },
+   {
+    "foto": "madri-rua",
+    "topo": "Espanha",
+    "num": "24 meses",
+    "sub": "Mas não pode trabalhar até trocar pra permissão de trabalho.",
+    "b": "🇪🇸",
+    "y": 0.6
+   },
+   {
+    "foto": "geres-gramado",
+    "topo": "Escolhe o mestrado olhando também o que vem depois dele.",
+    "sub": "Salva pra comparar na hora da inscrição.",
+    "y": 0.5
+   }
+  ]
+ },
+ {
+  "id": "k10-erasmus-mundus",
+  "caption": "Você toparia estudar em dois países no mesmo mestrado?\n\nCada mestrado tem site, prazo e exigência próprios, e alguns do catálogo não têm bolsa. Quem já ganhou essa bolsa uma vez não pode pedir de novo.\n\nPra achar a lista, procura \"Erasmus Mundus Catalogue\" no site da EACEA, a agência de educação da União Europeia.\n\nAs fotos são de Portugal e da Espanha.\n\nFontes: EACEA e Guia do Programa Erasmus+ 2027.\n\n#erasmusmundus #bolsadeestudos #mestradonoexterior #planodefuga",
+  "dados": [
+   "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus"
+  ],
+  "slides": [
+   {
+    "foto": "porto-rio",
+    "topo": "A União Europeia paga pra você fazer mestrado em pelo menos dois países.",
+    "y": 0.4
+   },
+   {
+    "foto": "geres-hotel",
+    "topo": "A bolsa",
+    "num": "€ 1.400",
+    "sub": "por mês, do começo ao fim do curso.",
+    "y": 0.6
+   },
+   {
+    "foto": "madri-ponte",
+    "topo": "Mensalidade",
+    "num": "€ 0",
+    "sub": "Quem tem a bolsa não paga o curso.",
+    "y": 0.6
+   },
+   {
+    "foto": "geres-ladeira",
+    "topo": "Duração",
+    "num": "1 a 2 anos",
+    "sub": "Em 24 meses, a bolsa soma 33.600 euros. Passagem, visto e aluguel saem daí.",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-muro",
+    "topo": "Quem pode",
+    "num": "Graduação",
+    "sub": "Aceita gente do mundo inteiro. O diploma tem que ser reconhecido.",
+    "y": 0.6
+   },
+   {
+    "foto": "geres-rua-pedra",
+    "topo": "Inscrição",
+    "num": "Até janeiro",
+    "sub": "A maioria abre em outubro e fecha em janeiro, pra começar no ano letivo seguinte.",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-trilha",
+    "topo": "O catálogo oficial tem uns 200 projetos, e cada um tem o próprio prazo.",
+    "sub": "Manda pra quem tá terminando a faculdade.",
+    "y": 0.5
+   }
+  ]
+ },
+ {
+  "id": "k11-chancenkarte",
+  "caption": "Quantos pontos você faz? Conta aqui.\n\nÉ a Chancenkarte. Também dão ponto: profissão em falta na Alemanha (1), alemão A2 (1), B1 (2) ou B2 (3), já ter morado lá por 6 meses (1) e diploma com reconhecimento parcial (4). Quem tem o diploma totalmente reconhecido na Alemanha não precisa de pontos.\n\nOs 1.091 euros por mês são o valor de 2026. Confere o de 2027 antes de juntar o dinheiro.\n\nAs fotos são de Portugal e da Espanha.\n\nFonte: Make it in Germany, site do governo alemão, consultado em 30/12/2026.\n\n#chancenkarte #trabalharnaalemanha #sairdobrasil #planodefuga",
+  "dados": [
+   "https://www.make-it-in-germany.com/en/visa-recognition/opportunity-card/job-search"
+  ],
+  "slides": [
+   {
+    "foto": "trem-janela",
+    "topo": "A Alemanha tem um visto pra você ir procurar emprego lá, sem proposta nenhuma.",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-represa",
+    "topo": "Duração",
+    "num": "Até 1 ano",
+    "sub": "Enquanto procura, pode trabalhar 20 horas por semana.",
+    "b": "🇩🇪",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-hotel",
+    "topo": "Pra pedir",
+    "num": "Diploma",
+    "sub": "de faculdade ou curso técnico de 2 anos, mais alemão A1 ou inglês B2.",
+    "y": 0.6
+   },
+   {
+    "foto": "geres-parque",
+    "topo": "Mínimo",
+    "num": "6 pontos",
+    "sub": "Contam idade, experiência, idioma e profissão.",
+    "y": 0.6
+   },
+   {
+    "foto": "geres-gramado",
+    "topo": "Idade",
+    "num": "2 pontos",
+    "sub": "antes de fazer 35 anos. Dos 35 aos 40, 1 ponto.",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-ladeira",
+    "topo": "Experiência",
+    "num": "3 pontos",
+    "sub": "com 5 anos na área nos últimos 7. Com 2 anos nos últimos 5, são 2 pontos.",
+    "y": 0.5
+   },
+   {
+    "foto": "porto-canal",
+    "topo": "Dinheiro",
+    "num": "€ 1.091",
+    "sub": "por mês guardados, no valor de 2026.",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-arvore",
+    "topo": "33 anos, 5 de experiência e inglês C1 dão 6 pontos, sem falar alemão.",
+    "sub": "Faz a tua soma e escreve aqui.",
+    "y": 0.6
+   }
+  ]
+ },
+ {
+  "id": "k12-holanda-2027",
+  "caption": "Teu salário de hoje chega em qual dessas faixas?\n\nSão valores brutos por mês, sem contar o adicional de férias, e valem pra pedidos feitos em 2027. A faixa menor é pra quem se formou há até 3 anos na Holanda ou numa universidade top 200 e cumpre as regras do ano de procura de emprego.\n\nAs fotos são de Portugal e da Espanha.\n\nFonte: IND, o serviço de imigração da Holanda (dezembro de 2026).\n\n#holanda #vistodetrabalho #trabalharnaeuropa #planodefuga",
+  "dados": [
+   "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+   "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year"
+  ],
+  "slides": [
+   {
+    "foto": "porto-canal",
+    "topo": "Quanto você precisa ganhar em 2027 pra ter visto de trabalho na Holanda?",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-gramado",
+    "topo": "Com 30 anos ou mais",
+    "num": "€ 6.168",
+    "sub": "brutos por mês",
+    "y": 0.5
+   },
+   {
+    "foto": "porto-predios",
+    "topo": "Com menos de 30",
+    "num": "€ 4.523",
+    "sub": "brutos por mês",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-rua-pedra",
+    "topo": "Recém-formado lá",
+    "num": "€ 3.241",
+    "sub": "brutos por mês. Vale também pra quem fez mestrado numa top 200 do mundo.",
+    "y": 0.5
+   },
+   {
+    "foto": "madri-ponte",
+    "topo": "A diferença",
+    "num": "€ 2.927",
+    "sub": "por mês entre ter feito mestrado lá e chegar com mais de 30 anos.",
+    "y": 0.6
+   },
+   {
+    "foto": "geres-trilha",
+    "topo": "É o visto de migrante altamente qualificado (kennismigrant).",
+    "sub": "Salva e compara com a proposta que te fizerem.",
+    "y": 0.5
+   }
+  ]
+ },
+ {
+  "id": "k13-irlanda-critical-skills",
+  "caption": "Tua profissão tá na lista da Irlanda? Procura por \"Critical Skills Occupations List\" no site do governo e conta aqui.\n\nO salário sobe pra 68.911 euros por ano se a profissão não estiver na lista. A taxa é de 1.000 euros, e 90% voltam se o pedido for negado.\n\nO governo já avisou que os valores vão subir por etapas até 2030. O de 2027 ainda não tinha saído em 30/12/2026.\n\nAs fotos são de Portugal e da Espanha.\n\nFontes: Department of Enterprise, Tourism and Employment (Irlanda) e KOD Lyons (Stamp 4).\n\n#irlanda #vistodetrabalho #trabalharfora #planodefuga",
+  "dados": [
+   "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/critical-skills-employment-permit",
+   "https://enterprise.gov.ie/en/news-and-events/department-news/2025/december/20251202.html",
+   "https://kodlyons.ie/critical-skills-employment-permit-changes/"
+  ],
+  "slides": [
+   {
+    "foto": "geres-represa",
+    "topo": "A Irlanda tem uma permissão de trabalho só pra profissão que falta lá.",
+    "y": 0.5
+   },
+   {
+    "foto": "porto-canal",
+    "topo": "Salário mínimo",
+    "num": "€ 40.904",
+    "sub": "por ano, com diploma na área e profissão da lista.",
+    "b": "🇮🇪",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-parque",
+    "topo": "Formado há menos de 1 ano",
+    "num": "€ 36.848",
+    "sub": "por ano",
+    "y": 0.6
+   },
+   {
+    "foto": "geres-ladeira",
+    "topo": "Contrato",
+    "num": "2 anos",
+    "sub": "É o mínimo que a proposta de emprego tem que ter.",
+    "y": 0.5
+   },
+   {
+    "foto": "porto-predios",
+    "topo": "Primeira empresa",
+    "num": "9 meses",
+    "sub": "Antes disso, só troca em caso de demissão ou mudança grave no emprego.",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-hotel",
+    "topo": "Família",
+    "num": "Pode ir",
+    "sub": "E o marido ou a esposa pode trabalhar em qualquer emprego.",
+    "y": 0.6
+   },
+   {
+    "foto": "geres-gramado",
+    "topo": "Depois de 2 anos, dá pra pedir o Stamp 4, que dispensa a permissão de trabalho.",
+    "sub": "Salva pra quando a proposta chegar.",
+    "y": 0.5
+   }
+  ]
+ },
+ {
+  "id": "k14-dinheiro-visto-estudante",
+  "caption": "Quanto tempo você levaria pra juntar um ano disso?\n\nÉ o mínimo pra uma pessoa se manter. Na Espanha é 100% do IPREM, um índice do governo, e a moradia já paga é descontada. Na Alemanha, o normal é deixar os 11.904 euros do ano numa conta bloqueada.\n\nCuidado com o valor da França: o portal da União Europeia ainda mostrava 615 euros em novembro, mas o site do governo francês, conferido em 18/12/2026, pede 891,80. O da Holanda é o de 2027.\n\nAs fotos são de Portugal e da Espanha.\n\nFontes: consulado da Espanha em São Paulo, Trabajar por el Mundo (valor do IPREM), Service-Public, IND, Fintiba e Shiksha (Alemanha).\n\n#vistodeestudante #estudarfora #mestradonoexterior #planodefuga",
+  "dados": [
+   "https://www.exteriores.gob.es/Consulados/saopaulo/pt/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx",
+   "https://trabajarporelmundo.org/visado-estudiante-espana/",
+   "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231?lang=en",
+   "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known",
+   "https://fintiba.com/moving-to-germany/studying/student-visa-and-residence-permit/",
+   "https://www.shiksha.com/studyabroad/blocked-accounts-for-germany-what-do-they-mean-applycontent5743"
+  ],
+  "slides": [
+   {
+    "foto": "europa-rua",
+    "topo": "Quanto dinheiro você precisa mostrar pra ter visto de estudante?",
+    "y": 0.2
+   },
+   {
+    "foto": "madri-rua",
+    "topo": "Espanha",
+    "num": "€ 600",
+    "sub": "por mês",
+    "b": "🇪🇸",
+    "y": 0.6
+   },
+   {
+    "foto": "geres-rua-pedra",
+    "topo": "França",
+    "num": "€ 891,80",
+    "sub": "por mês",
+    "b": "🇫🇷",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-parque",
+    "topo": "Alemanha",
+    "num": "€ 992",
+    "sub": "por mês, ou 11.904 euros por ano",
+    "b": "🇩🇪",
+    "y": 0.6
+   },
+   {
+    "foto": "porto-canal",
+    "topo": "Holanda",
+    "num": "€ 1.167,64",
+    "sub": "por mês, pra faculdade e mestrado",
+    "b": "🇳🇱",
+    "y": 0.5
+   },
+   {
+    "foto": "geres-arvore",
+    "topo": "Um ano na Holanda pede uns 6.800 euros a mais que um ano na Espanha.",
+    "sub": "Salva antes de escolher o país.",
+    "y": 0.6
+   }
+  ]
+ },
+ {
+  "id": "k15-passe-de-trem",
+  "caption": "Qual cidade você visitaria primeiro com um desses?\n\nEm Portugal, o passe é pra quem mora lá ou tem cidadania da União Europeia, e no Intercidades o lugar é reservado antes, de graça. Na Espanha, quem nasceu de 2001 em diante e tem residência legal paga 30 euros. Na Alemanha é assinatura mensal, e dá pra cancelar até o dia 10.\n\nO Alfa Pendular (Portugal) e o ICE (Alemanha) ficam de fora.\n\nAs fotos são de Portugal e da Espanha.\n\nFontes: CP, La Moncloa e Deutsche Bahn, com os preços de 2027 na Espanha e na Alemanha.\n\n#viajarpelaeuropa #trem #morarfora #planodefuga",
+  "dados": [
+   "https://www.cp.pt/info/w/ferroviario-verde",
+   "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/paginas/2026/ayudas-descuentos-transporte-publico-2027.aspx",
+   "https://int.bahn.de/en/offers/regional/deutschland-ticket"
+  ],
+  "slides": [
+   {
+    "foto": "trem-janela",
+    "topo": "Em 3 países da Europa você paga uma vez e anda de trem o mês inteiro.",
+    "y": 0.5
+   },
+   {
+    "foto": "porto-rio",
+    "topo": "Portugal",
+    "num": "€ 20",
+    "sub": "por 30 dias. Vale nos regionais, urbanos e no Intercidades, na 2ª classe.",
+    "b": "🇵🇹",
+    "y": 0.4
+   },
+   {
+    "foto": "madri-ponte",
+    "topo": "Espanha",
+    "num": "€ 60",
+    "sub": "por 30 dias. Vale nos trens de Cercanías e Media Distancia e em ônibus entre regiões.",
+    "b": "🇪🇸",
+    "y": 0.6
+   },
+   {
+    "foto": "geres-parque",
+    "topo": "Alemanha",
+    "num": "€ 66,80",
+    "sub": "por mês. Vale em trem regional, metrô, bonde e ônibus no país todo.",
+    "b": "🇩🇪",
+    "y": 0.6
+   },
+   {
+    "foto": "porto-predios",
+    "topo": "Em Portugal, o passe do mês custa menos de 70 centavos de euro por dia.",
+    "sub": "Salva pra tua viagem.",
+    "y": 0.5
+   }
+  ]
+ },
+ {
+  "id": "k16-museus-de-graca",
+  "caption": "Qual desses você quer ver primeiro?\n\nNos horários grátis entra qualquer pessoa, de qualquer país, mas a fila é grande. No Louvre não tem em julho e agosto, e a próxima sexta grátis é 5 de fevereiro. No Vaticano, a entrada é das 9h às 12h30, e o próximo domingo é 31 de janeiro. Exposição temporária costuma ser paga.\n\nAs fotos são de Portugal e da Espanha.\n\nFontes: Louvre, British Museum, Ministério da Cultura da Itália, La Maleta Inquieta (Prado), Qué (Reina Sofía) e The Wom (Vaticano).\n\n#viajarpelaeuropa #museus #viagembarata #planodefuga",
+  "dados": [
+   "https://www.louvre.fr/en/visit/hours-admission",
+   "https://lamaletainquieta.com/museo-del-prado/",
+   "https://www.que.es/2026/12/03/museos-gratis-navidad-madrid/",
+   "https://www.britishmuseum.org/visit",
+   "https://cultura.gov.it/comunicato/28629",
+   "https://pixidia.com/it/domenica-al-museo-2027-musei-gratuiti-italia/",
+   "https://travel.thewom.it/italia/lazio/roma/musei-vaticani-gratis-date.html"
+  ],
+  "slides": [
+   {
+    "foto": "europa-rua",
+    "topo": "O Louvre custa 32 euros pra brasileiro. Na primeira sexta do mês, é de graça.",
+    "y": 0.2
+   },
+   {
+    "foto": "porto-predios",
+    "topo": "Louvre, Paris",
+    "num": "Sexta, 18h",
+    "sub": "Na primeira sexta do mês, menos em julho e agosto.",
+    "b": "🇫🇷",
+    "y": 0.5
+   },
+   {
+    "foto": "madri-rua",
+    "topo": "Prado, Madri",
+    "num": "Todo dia",
+    "sub": "De segunda a sábado, das 18h às 20h. Domingo, das 17h às 19h.",
+    "b": "🇪🇸",
+    "y": 0.6
+   },
+   {
+    "foto": "madri-ponte",
+    "topo": "Reina Sofía, Madri",
+    "num": "19h-21h",
+    "sub": "Segunda e de quarta a sábado. Domingo, das 12h30 às 14h30.",
+    "b": "🇪🇸",
+    "y": 0.6
+   },
+   {
+    "foto": "geres-rua-pedra",
+    "topo": "Coliseu, Roma",
+    "num": "1º domingo",
+    "sub": "de cada mês. Vale pros museus do Estado na Itália toda.",
+    "b": "🇮🇹",
+    "y": 0.5
+   },
+   {
+    "foto": "porto-canal",
+    "topo": "Museus do Vaticano",
+    "num": "Último domingo",
+    "sub": "de cada mês, com entrada até 12h30.",
+    "b": "🇻🇦",
+    "y": 0.5
+   },
+   {
+    "foto": "porto-rio",
+    "topo": "British Museum, Londres",
+    "num": "Sempre",
+    "sub": "O acervo permanente é grátis todos os dias.",
+    "b": "🇬🇧",
+    "y": 0.4
+   },
+   {
+    "foto": "geres-trilha",
+    "topo": "Dá pra ver o Prado e o Reina Sofía sem pagar os 27 euros dos dois ingressos.",
+    "sub": "Salva pra tua viagem.",
+    "y": 0.5
+   }
+  ]
+ }
+]
